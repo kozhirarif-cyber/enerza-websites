@@ -30,48 +30,19 @@
         min-height: 100vh;
         margin: 0;
         display: grid;
-        grid-template-rows: 1fr auto;
+        place-items: center;
       }
 
       main {
         width: min(100% - 40px, 1040px);
-        margin: auto;
-        padding: 88px 0 96px;
-      }
-
-      .eyebrow {
-        margin: 0 0 18px;
-        color: #b9682c;
-        font-size: 0.75rem;
-        font-weight: 750;
-        letter-spacing: 0.18em;
-        text-transform: uppercase;
-      }
-
-      h1 {
-        max-width: 720px;
-        margin: 0;
-        color: #062b4d;
-        font-family: Georgia, "Times New Roman", serif;
-        font-size: clamp(2.7rem, 7vw, 5.4rem);
-        font-weight: 500;
-        letter-spacing: -0.055em;
-        line-height: 0.99;
-      }
-
-      .intro {
-        max-width: 570px;
-        margin: 24px 0 0;
-        color: #607181;
-        font-size: 1.08rem;
-        line-height: 1.7;
+        padding: 40px 0;
       }
 
       .choices {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 20px;
-        margin-top: 54px;
+        margin: 0;
       }
 
       .choice {
@@ -144,23 +115,10 @@
         transform: translateX(4px);
       }
 
-      footer {
-        padding: 20px;
-        border-top: 1px solid #e3e8eb;
-        color: #83909b;
-        font-size: 0.8rem;
-        text-align: center;
-      }
-
       @media (max-width: 640px) {
-        main {
-          padding: 66px 0;
-        }
-
         .choices {
           grid-template-columns: 1fr;
           gap: 14px;
-          margin-top: 38px;
         }
 
         .choice {
@@ -181,13 +139,6 @@
   </head>
   <body>
     <main>
-      <p class="eyebrow">Enerza Corporation</p>
-      <h1>Powering progress.<br />Choose your experience.</h1>
-      <p class="intro">
-        Explore either version of the Enerza Corporation website. Each experience
-        is available in its own space.
-      </p>
-
       <section class="choices" aria-label="Website versions">
         <a class="choice" href="./v1/index.html">
           <span class="number">VERSION 01</span>
@@ -208,6 +159,5 @@
         </a>
       </section>
     </main>
-    <footer>Enerza Corporation · Choose a website version</footer>
   </body>
 </html>
