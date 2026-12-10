@@ -1,0 +1,3 @@
+# Blocks all crawling during development. Replace at launch (M7).
+User-agent: *
+Disallow: /
