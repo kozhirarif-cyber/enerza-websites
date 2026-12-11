@@ -40,7 +40,7 @@
 
       .choices {
         display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
         gap: 20px;
         margin: 0;
       }
@@ -139,7 +139,7 @@
   </head>
   <body>
     <main>
-      <section class="choices" aria-label="Website versions">
+      <section class="choices" aria-label="Websites and company profile">
         <a class="choice" href="./v1/index.html">
           <span class="number">VERSION 01</span>
           <h2>Enerza Website</h2>
@@ -156,6 +156,15 @@
             The updated bilingual experience, with English and Arabic pages.
           </p>
           <span class="open">Open version 2 <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="choice" href="./enerza-corps/">
+          <span class="number">COMPANY PROFILE</span>
+          <h2>Enerza Corporation</h2>
+          <p class="description">
+            Read the latest company profile and visit the existing bilingual
+            website.
+          </p>
+          <span class="open">View the company profile <span aria-hidden="true">→</span></span>
         </a>
       </section>
     </main>

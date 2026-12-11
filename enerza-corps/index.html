@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore Enerza Corporation's bilingual website and company profile."
+    />
+    <meta name="theme-color" content="#062b4d" />
+    <title>Enerza Corporation — Company Profile</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: Inter, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+        color: #172f42;
+        background: #f5f7f8;
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-width: 320px;
+        min-height: 100vh;
+        margin: 0;
+        display: grid;
+        place-items: center;
+      }
+
+      main {
+        width: min(100% - 40px, 760px);
+        padding: 48px 0;
+      }
+
+      .back {
+        color: #607181;
+        font-size: 0.9rem;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 4px;
+      }
+
+      h1 {
+        margin: 36px 0 12px;
+        color: #062b4d;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(2.4rem, 7vw, 4rem);
+        font-weight: 500;
+      }
+
+      .intro {
+        margin: 0;
+        color: #607181;
+        line-height: 1.7;
+      }
+
+      .choices {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 16px;
+        margin-top: 32px;
+      }
+
+      .choice {
+        display: flex;
+        min-height: 180px;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 24px;
+        border: 1px solid #dfe5e8;
+        border-radius: 12px;
+        background: #fff;
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .choice:focus-visible,
+      .back:focus-visible {
+        outline: 3px solid #b9682c;
+        outline-offset: 4px;
+      }
+
+      .label {
+        color: #b9682c;
+        font-size: 0.76rem;
+        font-weight: 750;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      h2 {
+        margin: 22px 0 10px;
+        color: #062b4d;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 1.45rem;
+        font-weight: 500;
+      }
+
+      .action {
+        margin-top: auto;
+        padding-top: 22px;
+        color: #062b4d;
+        font-size: 0.9rem;
+        font-weight: 700;
+      }
+
+      @media (max-width: 600px) {
+        main {
+          padding: 32px 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a class="back" href="../index.html">← Back to website versions</a>
+      <h1>Enerza Corporation</h1>
+      <p class="intro">
+        Download the current company profile or visit Enerza Corporation's
+        existing bilingual website.
+      </p>
+      <section class="choices" aria-label="Enerza Corporation resources">
+        <a class="choice" href="../v2/index.html">
+          <span class="label">Website</span>
+          <h2>Current bilingual website</h2>
+          <span class="action">Open version 2 →</span>
+        </a>
+        <a class="choice" href="./enerza-company-profile.pdf">
+          <span class="label">Company profile</span>
+          <h2>Enerza Corporation PDF</h2>
+          <span class="action">View the profile →</span>
+        </a>
+      </section>
+    </main>
+  </body>
+</html>
